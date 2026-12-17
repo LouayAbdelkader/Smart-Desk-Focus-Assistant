@@ -1,0 +1,22 @@
+# SMART DESK FOCUS ASSISTANT - Python 3.11
+#
+# ORDRE D'INSTALLATION (important) :
+#   1) PyTorch + Torchvision EN PREMIER, avec la commande du selecteur officiel :
+#      https://pytorch.org/get-started/locally/
+#      (ne pas les installer via ce fichier : on risquerait d'obtenir une version CPU)
+#   2) puis : pip install -r requirements.txt
+#
+# Les versions ne sont volontairement pas fixees ici. Elles seront figees avec
+# "pip freeze" une fois l'environnement installe et valide.
+#
+# ultralytics installe deja numpy, opencv-python et matplotlib comme dependances ;
+# ils sont listes pour rendre le projet explicite.
+ultralytics
+# Install the CUDA/CPU-specific PyTorch build appropriate for your system first.
+torch
+torchvision
+opencv-python
+numpy
+matplotlib
+scikit-learn
+pyttsx3

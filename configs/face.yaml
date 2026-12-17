@@ -1,0 +1,8 @@
+# Configuration du dataset YOLO - Detection de visages (Modele 1)
+# A completer a l'etape de preparation des datasets (aucun dataset telecharge pour l'instant).
+# Les chemins ci-dessous sont des exemples, relatifs au dossier 'path'.
+path: datasets/face
+train: images/train
+val: images/val
+names:
+  0: face

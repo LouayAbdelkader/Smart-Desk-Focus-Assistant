@@ -1,0 +1,7 @@
+# Configuration du dataset YOLO - Detection de telephones (Modele 3)
+# A completer a l'etape de preparation des datasets (aucun dataset telecharge pour l'instant).
+path: datasets/phone
+train: images/train
+val: images/val
+names:
+  0: phone

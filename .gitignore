@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+.vscode/
+results/
+
+# Datasets : tout est ignore, a tous les niveaux, sauf les .gitkeep de datasets/<sous-dossier>/
+datasets/**
+!datasets/*/
+!datasets/*/.gitkeep
+
+# Modeles : tout est ignore, a tous les niveaux, sauf les .gitkeep de models/<sous-dossier>/
+models/**
+!models/*/
+!models/*/.gitkeep
+!models/eye_classification/
+!models/eye_classification/*.py
+
+# Poids et sorties de modeles : on garde la structure, pas les fichiers lourds
+*.pt
+*.pth
+*.onnx
+*.engine
+*.log

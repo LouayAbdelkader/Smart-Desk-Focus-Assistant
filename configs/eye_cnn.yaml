@@ -1,0 +1,23 @@
+# Defaults mirror the training CLI; images are normalized from [0,1] to [-1,1].
+data_root: datasets/eyes/processed
+image_size: 64
+input_channels: 3
+class_to_idx:
+  Closed_Eyes: 0
+  Open_Eyes: 1
+batch_size: 16
+learning_rate: 0.001
+epochs: 50
+weight_decay: 0.0001
+optimizer: AdamW
+early_stopping_patience: 8
+seed: 42
+num_workers: 0
+normalization:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+checkpoint: models/eyes/best_eye_cnn.pth
+results_dir: results/eyes
+augmentation:
+  horizontal_flip_probability: 0.5
+  brightness_range: [0.85, 1.15]
